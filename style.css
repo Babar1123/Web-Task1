@@ -1,0 +1,37 @@
+:root {
+    --bg-dark: #0b0f19;
+    --card-bg: #161b22;
+    --accent: #3b82f6; /* Modern Blue */
+    --text-white: #f0f6fc;
+    --text-gray: #8b949e;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background: var(--bg-dark); color: var(--text-white); line-height: 1.6; }
+
+.container { max-width: 1000px; margin: auto; padding: 50px 20px; }
+.highlight { color: var(--accent); }
+
+nav { display: flex; justify-content: space-between; padding: 20px 10%; background: rgba(11, 15, 25, 0.9); position: sticky; top: 0; border-bottom: 1px solid #30363d; z-index: 10; }
+nav ul { display: flex; list-style: none; }
+nav ul li a { color: var(--text-white); text-decoration: none; margin-left: 25px; font-weight: 500; transition: 0.3s; }
+nav ul li a:hover { color: var(--accent); }
+
+.hero { height: 70vh; display: flex; align-items: center; text-align: center; }
+.hero h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.hero p { color: var(--text-gray); font-size: 1.2rem; max-width: 600px; margin: 20px auto; }
+
+.btn { padding: 12px 24px; background: var(--accent); color: white; text-decoration: none; border-radius: 6px; font-weight: bold; margin: 10px; display: inline-block; }
+.btn.secondary { background: transparent; border: 1px solid var(--accent); }
+
+.grid, .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 30px; }
+.card, .project-card, .job { background: var(--card-bg); padding: 30px; border-radius: 12px; border: 1px solid #30363d; transition: 0.3s; }
+.card:hover { border-color: var(--accent); }
+
+.highlight-card { border: 2px solid var(--accent); }
+
+.skills-flex { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.skills-flex span { background: #21262d; padding: 8px 16px; border-radius: 20px; font-size: 0.9rem; border: 1px solid #30363d; }
+
+footer { background: #010409; text-align: center; border-top: 1px solid #30363d; }
+footer a { color: var(--accent); text-decoration: none; }
